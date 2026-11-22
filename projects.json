@@ -71,6 +71,12 @@
       "subtitle": "Test",
       "url": "/ubt-test.html",
       "status": "Draft"
+    },
+    {
+      "title": "GR Concrete",
+      "subtitle": "Core Cutting",
+      "url": "/gr.html",
+      "status": "Draft"
     }
 
   ],
